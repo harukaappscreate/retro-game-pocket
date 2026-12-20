@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "HandheldParts")(type "KiCad")(uri "${KIPRJMOD}/lib/HandheldParts.kicad_sym")(options "")(descr "Parts for P4 POCKET"))
+)

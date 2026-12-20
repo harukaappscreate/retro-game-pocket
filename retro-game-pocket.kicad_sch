@@ -1,0 +1,558 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "0830ef5c-f767-434f-abd6-57549417f83b")
+  (paper "A3")
+  (title_block
+    (title "haruka_apps RETRO GAME POCKET (unofficial Pyxel handheld)")
+    (date "2026-12-20")
+    (rev "0.3")
+    (company "haruka_apps")
+    (comment 1 "Retro Board Jam 2026 entry - not tested")
+    (comment 2 "License: MIT (c) 2026 haruka_apps"))
+  (lib_symbols)
+  (sheet
+    (at 40 70)
+    (size 70 40)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 236 214 1))
+    (uuid "3c29802c-f4c1-46ca-a56d-2b8032db612c")
+    (property "Sheetname" "Power"
+      (at 40 69.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-game-pocket-power.kicad_sch"
+      (at 40 110.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b"
+          (page "2")))))
+  (sheet
+    (at 175 80)
+    (size 70 60)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 222 236 255 1))
+    (uuid "c6e2096d-afe6-45ec-b761-0f027974e729")
+    (property "Sheetname" "MCU"
+      (at 175 79.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-game-pocket-mcu.kicad_sch"
+      (at 175 140.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b"
+          (page "3")))))
+  (sheet
+    (at 300 45)
+    (size 70 30)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 226 247 230 1))
+    (uuid "095cf915-2dd9-4a4b-80fc-61661e6274d7")
+    (property "Sheetname" "LCD"
+      (at 300 44.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-game-pocket-lcd.kicad_sch"
+      (at 300 75.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b"
+          (page "4")))))
+  (sheet
+    (at 300 95)
+    (size 70 30)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 247 230 247 1))
+    (uuid "5260f091-c027-4df6-af05-fd997a01730d")
+    (property "Sheetname" "Audio"
+      (at 300 94.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-game-pocket-audio.kicad_sch"
+      (at 300 125.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b"
+          (page "5")))))
+  (sheet
+    (at 300 145)
+    (size 70 30)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 250 214 1))
+    (uuid "383a72d1-9424-4818-ad91-5293bab3b754")
+    (property "Sheetname" "microSD"
+      (at 300 144.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-game-pocket-sd.kicad_sch"
+      (at 300 175.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b"
+          (page "6")))))
+  (sheet
+    (at 175 175)
+    (size 70 30)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 236 236 236 1))
+    (uuid "6e6c0877-4b0b-4094-9672-f53d88ec7c21")
+    (property "Sheetname" "Buttons"
+      (at 175 174.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-game-pocket-buttons.kicad_sch"
+      (at 175 205.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b"
+          (page "7")))))
+  (sheet
+    (at 40 175)
+    (size 70 30)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 236 236 236 1))
+    (uuid "dacb838d-139e-4d90-a56e-56256d5aafb8")
+    (property "Sheetname" "Mechanical"
+      (at 40 174.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-game-pocket-mech.kicad_sch"
+      (at 40 205.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b"
+          (page "8")))))
+  (text "1S LiPo + MCP73831 charger (500 mA)"
+    (at 43 79 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "d49e52f2-6c12-40f6-a5bb-54fb93ce3950"))
+  (text "Q3: reverse-battery protection"
+    (at 43 83.2 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "efd2505d-3e19-44c1-9dcd-84c603807c63"))
+  (text "MT3608 boost 5.1 V -> Stamp VIN"
+    (at 43 87.4 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "f1096551-b078-4bc3-80f9-904182aee131"))
+  (text "AP2112K 3.3 V for LCD / microSD"
+    (at 43 91.6 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "99fc0031-550a-4db9-b09e-a5761e14e9ea"))
+  (text "M5Stack Stamp-P4 (ESP32-P4)"
+    (at 178 89 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "bacb4c6f-b1b7-4387-8cce-c0b67b2e980e"))
+  (text "16 MB flash / 32 MB PSRAM"
+    (at 178 93.2 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "8b183e6a-4916-4267-abb3-10bfdd784e44"))
+  (text "USB-C on the module:"
+    (at 178 97.4 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "d6cf06fe-2a0d-4294-a9f7-05b5034b8607"))
+  (text "programming + charging"
+    (at 178 101.6 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "28324745-97d3-4365-899b-db323e950e19"))
+  (text "ILI9341 240x320, SPI"
+    (at 303 54 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "c38635a7-baa1-4a37-8c49-a4f5c0ebd140"))
+  (text "Q2 backlight switch"
+    (at 303 58.2 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "be9d460c-d1c7-4fe6-ab38-c4fca1d64fdb"))
+  (text "MAX98357A, I2S"
+    (at 303 104 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "640233f3-a9c4-4282-8196-18966709cbd8"))
+  (text "8 ohm 1 W speaker (JST-PH)"
+    (at 303 108.2 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "23d42aeb-1283-4695-983d-803c15a645da"))
+  (text "4-bit SD bus"
+    (at 303 154 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "eb403c0b-7167-4bad-ba44-1ef204981714"))
+  (text "card detect"
+    (at 303 158.2 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "1ab4dda3-6a2a-4232-b8fd-00605c067197"))
+  (text "10 x 6 mm tact switches"
+    (at 178 184 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "aa671181-1fbf-404a-b7aa-76414738767f"))
+  (text "4 x M2.5 (corners)"
+    (at 43 184 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "0fca0543-24dc-430e-864c-bd1115d5b722"))
+  (text "4 x M3 (LCD module)"
+    (at 43 188.2 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "b74ce243-23d4-455f-9862-5e46d36ad025"))
+  (polyline
+    (pts
+      (xy 110 85)
+      (xy 175 95))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "d50b422d-766e-4c22-ad3e-ba10405452fd"))
+  (polyline
+    (pts
+      (xy 172.6097 95.7325)
+      (xy 175 95)
+      (xy 172.9404 93.5829))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "92659be6-2a64-4660-a1a2-ae3ac633de56"))
+  (text "VIN 5.1 V"
+    (at 144 89 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "32524e21-87fb-4d52-bc87-62efe706429c"))
+  (polyline
+    (pts
+      (xy 175 105)
+      (xy 110 98))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "e56e0585-84a4-42d6-a8f7-df9fc8d172e8"))
+  (polyline
+    (pts
+      (xy 112.3546 97.1599)
+      (xy 110 98)
+      (xy 112.1217 99.3222))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "431f4460-f455-4559-b3a1-6630d7cee6a3"))
+  (text "USB 5 V (charge)"
+    (at 144 100.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "4773d0a7-f66a-4485-a2e7-f68ece34c3d2"))
+  (polyline
+    (pts
+      (xy 175 120)
+      (xy 110 105))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "1c34fa80-112c-4596-bbd5-91da139f74f9"))
+  (polyline
+    (pts
+      (xy 112.438 104.4466)
+      (xy 110 105)
+      (xy 111.949 106.5658))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "35e8f455-958b-4941-9fbf-d14ef60b4278"))
+  (text "SYS_5V"
+    (at 144 111.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "d3470778-0edd-4c3c-ad5d-45ff8d388d61"))
+  (polyline
+    (pts
+      (xy 245 95)
+      (xy 300 60))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "cf61dc7f-a566-4ae0-bdbc-2473cbb69ac0"))
+  (polyline
+    (pts
+      (xy 298.6846 62.126)
+      (xy 300 60)
+      (xy 297.517 60.2912))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "d84c5a43-421a-4fb0-beb6-2696927c9d98"))
+  (text "SPI"
+    (at 274 76.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "329ea31f-818d-4fd6-86fc-b1af7e6b7239"))
+  (polyline
+    (pts
+      (xy 245 110)
+      (xy 300 110))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "a67e7eff-0e47-410b-89e1-6f8822b38e40"))
+  (polyline
+    (pts
+      (xy 297.7489 111.0874)
+      (xy 300 110)
+      (xy 297.7489 108.9126))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "500d792d-1448-4c8d-91f2-9bab0884571b"))
+  (text "I2S"
+    (at 274 109 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "bb6d9d03-d712-40a4-a929-734c08921b86"))
+  (polyline
+    (pts
+      (xy 245 125)
+      (xy 300 160))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "8ba68d3c-9436-424b-85ce-e76f9e6c0c99"))
+  (polyline
+    (pts
+      (xy 297.517 159.7088)
+      (xy 300 160)
+      (xy 298.6846 157.874))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "5a54dd40-f07b-4578-9c76-bf025b5b0c57"))
+  (text "SDMMC 4-bit"
+    (at 274 141.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "1fecb4ff-eaf5-42f8-87ae-158c3d7c3382"))
+  (polyline
+    (pts
+      (xy 210 175)
+      (xy 210 140))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "005e76f6-363b-46b8-84fc-0123725fc6fd"))
+  (polyline
+    (pts
+      (xy 211.0874 142.2511)
+      (xy 210 140)
+      (xy 208.9126 142.2511))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "971645df-fb4b-448f-8ca8-7a6551f4ec3f"))
+  (text "GPIO x 10"
+    (at 211.5 156.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "1b82625a-d564-45cb-bf3c-be7cf1464c77"))
+  (polyline
+    (pts
+      (xy 110 100)
+      (xy 300 70))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "b20d5dad-e794-44b2-9613-3642be79ff5f"))
+  (polyline
+    (pts
+      (xy 297.946 71.4252)
+      (xy 300 70)
+      (xy 297.6068 69.277))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "aeaa51af-58b2-48ba-9d47-d5bcd0f6f0b8"))
+  (text "3V3_P"
+    (at 200 78 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "79374654-57fa-4ef3-b1c8-7d9fa8ab97b5"))
+  (text "haruka_apps RETRO GAME POCKET"
+    (at 40 30 0)
+    (effects
+      (font
+        (size 4 4) bold)
+      (justify left bottom))
+    (uuid "55f1f780-954d-47f2-8ba5-279cdd520f29"))
+  (text "Unofficial handheld game board for Pyxel  (rev 0.3, 2026-12-20)"
+    (at 40 37 0)
+    (effects
+      (font
+        (size 2 2))
+      (justify left bottom))
+    (uuid "30492c60-703b-43cd-aeef-7d83620e51e3"))
+  (text "Not affiliated with Pyxel, its author, M5Stack, or fabPlane. Not manufactured or tested yet. No warranty."
+    (at 40 225 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "0b3217ed-45e0-4914-8c22-82512654e3cc"))
+  (text "Stamp-P4 pin map: from M5Stack docs (pin map image and SCH_Stamp-P4 2026-03-16). Pads from M5Stack M5_Hardware Stamp-P4.kicad_mod (MIT)."
+    (at 40 230.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "270ec828-e7e9-4496-8ff6-6873e6384377"))
+  (text "Inside the Stamp-P4, VIN and USB 5 V are joined by ideal diodes (CH213K) into SYS_5V. Q1 turns the boost off while USB is plugged in."
+    (at 40 236 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "b4258e52-6c94-4814-b886-16443f41f126"))
+  (text "Use a 1S LiPo with a protection circuit. Q3 protects against a reversed battery connector."
+    (at 40 241.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "73ded5db-c114-4a74-9c5b-829ea35d7d97"))
+  (text "Firmware is not part of this design yet (plan: port of pyxel-tab5)."
+    (at 40 247 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "6f9fd48c-36bb-4a48-86ef-395008e76e0e"))
+  (sheet_instances
+    (path "/"
+      (page "1"))))

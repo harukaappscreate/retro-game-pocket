@@ -1,0 +1,185 @@
+** Drc report for retro-game-pocket.kicad_pcb **
+** Created on 2026-12-20T12:24:43 **
+** Report includes: Errors, Warnings **
+
+** Found 55 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(30.0000 mm, 165.0000 mm): セグメント (Edge.Cuts 上)
+    @(30.4700 mm, 129.6000 mm): セグメント of SW3 、F.Silkscreen 上
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(30.0000 mm, 165.0000 mm): セグメント (Edge.Cuts 上)
+    @(29.1800 mm, 130.9000 mm): セグメント of SW3 、F.Silkscreen 上
+[lib_footprint_mismatch]: フットプリント 'R_0603_1608Metric' が、ライブラリ 'Resistor_SMD' のコピーと一致しません
+    Local override; warning
+    @(104.0000 mm, 55.0000 mm): フットプリント R16
+[lib_footprint_mismatch]: フットプリント 'SW_SPST_PTS645Sx43SMTR92' が、ライブラリ 'Button_Switch_SMD' のコピーと一致しません
+    Local override; warning
+    @(49.0000 mm, 95.0000 mm): フットプリント SW10
+[lib_footprint_mismatch]: フットプリント 'SW_SPST_PTS645Sx43SMTR92' が、ライブラリ 'Button_Switch_SMD' のコピーと一致しません
+    Local override; warning
+    @(92.5000 mm, 106.0000 mm): フットプリント SW17
+[lib_footprint_mismatch]: フットプリント 'R_0603_1608Metric' が、ライブラリ 'Resistor_SMD' のコピーと一致しません
+    Local override; warning
+    @(104.0000 mm, 45.0000 mm): フットプリント R12
+[lib_footprint_mismatch]: フットプリント 'LED_0603_1608Metric' が、ライブラリ 'LED_SMD' のコピーと一致しません
+    Local override; warning
+    @(50.5000 mm, 163.0000 mm): フットプリント D3
+[lib_footprint_mismatch]: フットプリント 'SW_SPST_PTS645Sx43SMTR92' が、ライブラリ 'Button_Switch_SMD' のコピーと一致しません
+    Local override; warning
+    @(82.0000 mm, 129.0000 mm): フットプリント SW19
+[lib_footprint_mismatch]: フットプリント 'C_0805_2012Metric' が、ライブラリ 'Capacitor_SMD' のコピーと一致しません
+    Local override; warning
+    @(57.5000 mm, 148.0000 mm): フットプリント C5
+[lib_footprint_mismatch]: フットプリント 'SW_SPST_PTS645Sx43SMTR92' が、ライブラリ 'Button_Switch_SMD' のコピーと一致しません
+    Local override; warning
+    @(49.0000 mm, 117.0000 mm): フットプリント SW11
+[lib_footprint_mismatch]: フットプリント 'R_0603_1608Metric' が、ライブラリ 'Resistor_SMD' のコピーと一致しません
+    Local override; warning
+    @(38.0000 mm, 125.0000 mm): フットプリント R2
+[lib_footprint_mismatch]: フットプリント 'R_0603_1608Metric' が、ライブラリ 'Resistor_SMD' のコピーと一致しません
+    Local override; warning
+    @(57.5000 mm, 131.5000 mm): フットプリント R8
+[lib_footprint_mismatch]: フットプリント 'TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm' が、ライブラリ 'Package_DFN_QFN' のコピーと一致しません
+    Local override; warning
+    @(100.0500 mm, 147.0500 mm): フットプリント U5
+[lib_footprint_mismatch]: フットプリント 'SW_SPST_PTS645Sx43SMTR92' が、ライブラリ 'Button_Switch_SMD' のコピーと一致しません
+    Local override; warning
+    @(103.0000 mm, 95.0000 mm): フットプリント SW16
+[lib_footprint_mismatch]: フットプリント 'C_0805_2012Metric' が、ライブラリ 'Capacitor_SMD' のコピーと一致しません
+    Local override; warning
+    @(51.0000 mm, 127.5000 mm): フットプリント C2
+[lib_footprint_mismatch]: フットプリント 'C_0603_1608Metric' が、ライブラリ 'Capacitor_SMD' のコピーと一致しません
+    Local override; warning
+    @(98.5000 mm, 142.0000 mm): フットプリント C10
+[lib_footprint_mismatch]: フットプリント 'R_0603_1608Metric' が、ライブラリ 'Resistor_SMD' のコピーと一致しません
+    Local override; warning
+    @(104.0000 mm, 52.5000 mm): フットプリント R15
+[lib_footprint_mismatch]: フットプリント 'SW_SPST_PTS645Sx43SMTR92' が、ライブラリ 'Button_Switch_SMD' のコピーと一致しません
+    Local override; warning
+    @(38.5000 mm, 106.0000 mm): フットプリント SW12
+[lib_footprint_mismatch]: フットプリント 'SOT-23-5' が、ライブラリ 'Package_TO_SOT_SMD' のコピーと一致しません
+    Local override; warning
+    @(44.0000 mm, 129.5000 mm): フットプリント U2
+[lib_footprint_mismatch]: フットプリント 'SOT-23' が、ライブラリ 'Package_TO_SOT_SMD' のコピーと一致しません
+    Local override; warning
+    @(42.6000 mm, 151.6000 mm): フットプリント Q3
+[lib_footprint_mismatch]: フットプリント 'R_0603_1608Metric' が、ライブラリ 'Resistor_SMD' のコピーと一致しません
+    Local override; warning
+    @(46.5000 mm, 78.0000 mm): フットプリント R10
+[lib_footprint_mismatch]: フットプリント 'R_0603_1608Metric' が、ライブラリ 'Resistor_SMD' のコピーと一致しません
+    Local override; warning
+    @(44.0000 mm, 133.0000 mm): フットプリント R1
+[lib_footprint_mismatch]: フットプリント 'C_0603_1608Metric' が、ライブラリ 'Capacitor_SMD' のコピーと一致しません
+    Local override; warning
+    @(104.0000 mm, 61.5000 mm): フットプリント C12
+[lib_footprint_mismatch]: フットプリント 'SOT-23' が、ライブラリ 'Package_TO_SOT_SMD' のコピーと一致しません
+    Local override; warning
+    @(46.5000 mm, 74.5000 mm): フットプリント Q2
+[lib_footprint_mismatch]: フットプリント 'C_0805_2012Metric' が、ライブラリ 'Capacitor_SMD' のコピーと一致しません
+    Local override; warning
+    @(51.5000 mm, 159.0000 mm): フットプリント C8
+[lib_footprint_mismatch]: フットプリント 'C_0805_2012Metric' が、ライブラリ 'Capacitor_SMD' のコピーと一致しません
+    Local override; warning
+    @(55.0000 mm, 148.0000 mm): フットプリント C4
+[lib_footprint_mismatch]: フットプリント 'C_0805_2012Metric' が、ライブラリ 'Capacitor_SMD' のコピーと一致しません
+    Local override; warning
+    @(104.0000 mm, 59.0000 mm): フットプリント C11
+[lib_footprint_mismatch]: フットプリント 'R_0603_1608Metric' が、ライブラリ 'Resistor_SMD' のコピーと一致しません
+    Local override; warning
+    @(47.0000 mm, 163.0000 mm): フットプリント R9
+[lib_footprint_mismatch]: フットプリント 'C_0603_1608Metric' が、ライブラリ 'Capacitor_SMD' のコピーと一致しません
+    Local override; warning
+    @(59.5000 mm, 131.5000 mm): フットプリント C6
+[lib_footprint_mismatch]: フットプリント 'SW_SPST_PTS645Sx43SMTR92' が、ライブラリ 'Button_Switch_SMD' のコピーと一致しません
+    Local override; warning
+    @(103.0000 mm, 117.0000 mm): フットプリント SW15
+[lib_footprint_mismatch]: フットプリント 'SOT-23-5' が、ライブラリ 'Package_TO_SOT_SMD' のコピーと一致しません
+    Local override; warning
+    @(47.0000 mm, 159.0000 mm): フットプリント U4
+[lib_footprint_mismatch]: フットプリント 'PinSocket_1x14_P2.54mm_Vertical' が、ライブラリ 'Connector_PinSocket_2.54mm' のコピーと一致しません
+    Local override; warning
+    @(35.5000 mm, 39.5000 mm): フットプリント J2
+[lib_footprint_mismatch]: フットプリント 'SOT-23-6' が、ライブラリ 'Package_TO_SOT_SMD' のコピーと一致しません
+    Local override; warning
+    @(49.0000 mm, 142.0000 mm): フットプリント U3
+[lib_footprint_mismatch]: フットプリント 'SW_SPST_PTS645Sx43SMTR92' が、ライブラリ 'Button_Switch_SMD' のコピーと一致しません
+    Local override; warning
+    @(113.5000 mm, 106.0000 mm): フットプリント SW14
+[lib_footprint_mismatch]: フットプリント 'C_0805_2012Metric' が、ライブラリ 'Capacitor_SMD' のコピーと一致しません
+    Local override; warning
+    @(43.0000 mm, 137.5000 mm): フットプリント C3
+[lib_footprint_mismatch]: フットプリント 'SW_SPST_PTS645Sx43SMTR92' が、ライブラリ 'Button_Switch_SMD' のコピーと一致しません
+    Local override; warning
+    @(70.0000 mm, 129.0000 mm): フットプリント SW18
+[lib_footprint_mismatch]: フットプリント 'JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal' が、ライブラリ 'Connector_JST' のコピーと一致しません
+    Local override; warning
+    @(116.8000 mm, 151.0000 mm): フットプリント J3
+[lib_footprint_mismatch]: フットプリント 'R_0603_1608Metric' が、ライブラリ 'Resistor_SMD' のコピーと一致しません
+    Local override; warning
+    @(42.6000 mm, 155.0000 mm): フットプリント R17
+[lib_footprint_mismatch]: フットプリント 'C_0805_2012Metric' が、ライブラリ 'Capacitor_SMD' のコピーと一致しません
+    Local override; warning
+    @(48.5000 mm, 127.5000 mm): フットプリント C1
+[lib_footprint_mismatch]: フットプリント 'R_0603_1608Metric' が、ライブラリ 'Resistor_SMD' のコピーと一致しません
+    Local override; warning
+    @(104.0000 mm, 47.5000 mm): フットプリント R13
+[lib_footprint_mismatch]: フットプリント 'R_0603_1608Metric' が、ライブラリ 'Resistor_SMD' のコピーと一致しません
+    Local override; warning
+    @(96.0000 mm, 150.5000 mm): フットプリント R11
+[lib_footprint_mismatch]: フットプリント 'SOT-23' が、ライブラリ 'Package_TO_SOT_SMD' のコピーと一致しません
+    Local override; warning
+    @(56.5000 mm, 137.5000 mm): フットプリント Q1
+[lib_footprint_mismatch]: フットプリント 'R_0603_1608Metric' が、ライブラリ 'Resistor_SMD' のコピーと一致しません
+    Local override; warning
+    @(55.5000 mm, 131.5000 mm): フットプリント R7
+[lib_footprint_mismatch]: フットプリント 'LED_0603_1608Metric' が、ライブラリ 'LED_SMD' のコピーと一致しません
+    Local override; warning
+    @(41.5000 mm, 125.0000 mm): フットプリント D1
+[lib_footprint_mismatch]: フットプリント 'C_0603_1608Metric' が、ライブラリ 'Capacitor_SMD' のコピーと一致しません
+    Local override; warning
+    @(42.5000 mm, 159.0000 mm): フットプリント C7
+[lib_footprint_mismatch]: フットプリント 'R_0603_1608Metric' が、ライブラリ 'Resistor_SMD' のコピーと一致しません
+    Local override; warning
+    @(104.0000 mm, 50.0000 mm): フットプリント R14
+[lib_footprint_mismatch]: フットプリント 'microSD_HC_Molex_104031-0811' が、ライブラリ 'Connector_Card' のコピーと一致しません
+    Local override; warning
+    @(115.6000 mm, 54.0000 mm): フットプリント J4
+[lib_footprint_mismatch]: フットプリント 'R_0603_1608Metric' が、ライブラリ 'Resistor_SMD' のコピーと一致しません
+    Local override; warning
+    @(52.5000 mm, 137.5000 mm): フットプリント R5
+[lib_footprint_mismatch]: フットプリント 'JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal' が、ライブラリ 'Connector_JST' のコピーと一致しません
+    Local override; warning
+    @(35.2000 mm, 149.0000 mm): フットプリント J1
+[lib_footprint_mismatch]: フットプリント 'R_0603_1608Metric' が、ライブラリ 'Resistor_SMD' のコピーと一致しません
+    Local override; warning
+    @(57.0000 mm, 142.5000 mm): フットプリント R4
+[lib_footprint_mismatch]: フットプリント 'R_0603_1608Metric' が、ライブラリ 'Resistor_SMD' のコピーと一致しません
+    Local override; warning
+    @(60.0000 mm, 137.5000 mm): フットプリント R6
+[lib_footprint_mismatch]: フットプリント 'SW_SPST_PTS645Sx43SMTR92' が、ライブラリ 'Button_Switch_SMD' のコピーと一致しません
+    Local override; warning
+    @(59.5000 mm, 106.0000 mm): フットプリント SW13
+[lib_footprint_mismatch]: フットプリント 'C_0805_2012Metric' が、ライブラリ 'Capacitor_SMD' のコピーと一致しません
+    Local override; warning
+    @(96.0000 mm, 142.0000 mm): フットプリント C9
+[lib_footprint_mismatch]: フットプリント 'R_0603_1608Metric' が、ライブラリ 'Resistor_SMD' のコピーと一致しません
+    Local override; warning
+    @(55.0000 mm, 142.5000 mm): フットプリント R3
+[lib_footprint_mismatch]: フットプリント 'PinHeader_1x06_P2.54mm_Vertical' が、ライブラリ 'Connector_PinHeader_2.54mm' のコピーと一致しません
+    Local override; warning
+    @(118.5000 mm, 119.0000 mm): フットプリント J5
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

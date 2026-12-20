@@ -1,0 +1,1277 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "e8912227-c32d-4eb1-ba1a-840552c1e286")
+  (paper "A3")
+  (title_block
+    (title "haruka_apps RETRO GAME POCKET - Audio")
+    (date "2026-12-20")
+    (rev "0.3")
+    (company "haruka_apps")
+    (comment 1 "Unofficial handheld board for Pyxel - not tested")
+    (comment 2 "License: MIT (c) 2026 haruka_apps"))
+  (lib_symbols
+    (symbol "Audio:MAX98357A"
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at -8.89 11.43 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "MAX98357A"
+        (at 10.16 11.43 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm"
+        (at -1.27 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX98357A-MAX98357B.pdf"
+        (at 0 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "pcm tdm i2s left-justified amplifier audio dac"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Mono DAC with amplifier, I2S, PCM, TDM, 32-bit, 96khz, 3.2W, TQFP-16"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "TQFN*3x3mm*P0.5mm*EP1.23x1.23mm*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "MAX98357A_1_1"
+        (rectangle
+          (start -10.16 10.16)
+          (end 10.16 -10.16)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (pin input line
+          (at -12.7 7.62 0)
+          (length 2.54)
+          (name "DIN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at 12.7 5.08 180)
+          (length 2.54)
+          (name "OUTN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "10"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -2.54 -12.7 90)
+          (length 2.54) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "11"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin no_connect line
+          (at 10.16 -5.08 180)
+          (length 2.54) hide
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "12"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin no_connect line
+          (at 10.16 -7.62 180)
+          (length 2.54) hide
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "13"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -12.7 2.54 0)
+          (length 2.54)
+          (name "LRCLK"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "14"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -2.54 -12.7 90)
+          (length 2.54) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "15"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -12.7 5.08 0)
+          (length 2.54)
+          (name "BCLK"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "16"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin unspecified line
+          (at 2.54 -12.7 90)
+          (length 2.54)
+          (name "PAD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "17"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -12.7 -5.08 0)
+          (length 2.54)
+          (name "GAIN_SLOT"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -2.54 -12.7 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -12.7 -2.54 0)
+          (length 2.54)
+          (name "~{SD_MODE}"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin no_connect line
+          (at 10.16 2.54 180)
+          (length 2.54) hide
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin no_connect line
+          (at 10.16 0 180)
+          (length 2.54) hide
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 0 12.7 270)
+          (length 2.54)
+          (name "VDD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 12.7 270)
+          (length 2.54) hide
+          (name "VDD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at 12.7 7.62 180)
+          (length 2.54)
+          (name "OUTP"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "9"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "power:GND"
+      (power)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "GND"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Power symbol creates a global label with name \"GND\" , ground"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 270)
+          (length 0) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Device:R"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at -1.778 0 90)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Device:C"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0.254))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "C"
+        (at 0.635 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Connector_Generic:Conn_01x02"
+      (pin_names
+        (offset 1.016) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Conn_01x02"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "Connector*:*_1x??_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "Conn_01x02_1_1"
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 1.27)
+          (end 1.27 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))))
+  (symbol
+    (lib_id "Audio:MAX98357A")
+    (at 60.96 60.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "37d09903-9c12-4974-bb8a-a0f00a1150ac")
+    (property "Reference" "U5"
+      (at 74.93 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "MAX98357A"
+      (at 74.93 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm"
+      (at 60.96 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 60.96 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "Analog Devices MAX98357AETE+T"
+      (at 60.96 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "46fb19c3-052d-4b17-bba5-a9311b935903"))
+    (pin "10"
+      (uuid "de9870f6-e482-452a-baf2-014bcc25bba2"))
+    (pin "11"
+      (uuid "3e814f50-851c-4a63-a08c-1d71c1537fe7"))
+    (pin "12"
+      (uuid "de4cfebd-aadb-4bf8-8ec2-3a88263b4d23"))
+    (pin "13"
+      (uuid "432fab93-c918-494a-85b9-2c7ec0282e92"))
+    (pin "14"
+      (uuid "2f86e73c-16b1-4adc-aa72-b4ab572dc4c0"))
+    (pin "15"
+      (uuid "4919006a-0b6c-4219-bf1f-1aaccdf488b7"))
+    (pin "16"
+      (uuid "aed64048-608f-47fa-af89-709f659288f3"))
+    (pin "17"
+      (uuid "e1c30c44-b37a-4de3-90a1-d4e3dad6cc66"))
+    (pin "2"
+      (uuid "48f0c602-71b4-4ab8-927a-1b7475c69ae6"))
+    (pin "3"
+      (uuid "072867e6-e4cb-4146-8437-18e146f8bc86"))
+    (pin "4"
+      (uuid "bf2fca82-dfc5-49d9-8f30-3dfbe229a4be"))
+    (pin "5"
+      (uuid "24c5a7ee-8a46-4581-8ddd-125f0149c0d5"))
+    (pin "6"
+      (uuid "56f1bacc-bc5b-4788-ba63-c0952242193a"))
+    (pin "7"
+      (uuid "14f6a163-9f55-4722-9d99-9357fcf49d0a"))
+    (pin "8"
+      (uuid "efac6ae1-f6f1-455d-b394-2d6bfbfc5c75"))
+    (pin "9"
+      (uuid "89d2b852-6be8-4bb1-b891-19496cd1fd1d"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/5260f091-c027-4df6-af05-fd997a01730d"
+          (reference "U5")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 48.26 53.34)
+      (xy 45.72 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f8461462-883a-4d2a-841b-b0b832794605"))
+  (global_label "I2S_DOUT"
+    (shape bidirectional)
+    (at 45.72 53.34 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "b9d76aae-40bf-48f1-83b8-bf40b2c42fad")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 45.72 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 73.66 55.88)
+      (xy 76.2 55.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a715d8e0-22bf-4e9a-af65-e10c30df7ac1"))
+  (label "SPK_N"
+    (at 76.2 55.88 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "f2291f6a-6578-40fc-904b-03b6b0155253"))
+  (wire
+    (pts
+      (xy 58.42 73.66)
+      (xy 58.42 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6445c127-5eaa-47dc-8ea4-63aee06439b6"))
+  (symbol
+    (lib_id "power:GND")
+    (at 58.42 76.2 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "85d73a12-e78e-465e-9061-2c2b2b7dd407")
+    (property "Reference" "#PWR_AUDIO_01"
+      (at 58.42 82.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 58.42 80 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 58.42 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 58.42 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f922fb25-34b7-468e-ae58-2f79a60255bb"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/5260f091-c027-4df6-af05-fd997a01730d"
+          (reference "#PWR_AUDIO_01")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 48.26 58.42)
+      (xy 45.72 58.42))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cff1c0ce-2790-4cfc-ac6a-851e72000d2f"))
+  (global_label "I2S_LRCK"
+    (shape bidirectional)
+    (at 45.72 58.42 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "d7b86fb0-3cae-4db0-bd9b-bda009a25d9e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 45.72 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 48.26 55.88)
+      (xy 45.72 55.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "72a117df-71c7-42e6-8643-0528de9c9bf2"))
+  (global_label "I2S_BCLK"
+    (shape bidirectional)
+    (at 45.72 55.88 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "a66e8c7f-ab50-4272-a14a-045fdb664db9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 45.72 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 63.5 73.66)
+      (xy 63.5 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d7e7b600-509a-4c60-984e-e2f5c6ead5ce"))
+  (symbol
+    (lib_id "power:GND")
+    (at 63.5 76.2 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "b73ccd74-b08f-44c5-b1be-f29f9348770f")
+    (property "Reference" "#PWR_AUDIO_02"
+      (at 63.5 82.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 63.5 80 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 63.5 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 63.5 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "b978ea3b-64e8-41fc-b9ef-e7896a3a81ec"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/5260f091-c027-4df6-af05-fd997a01730d"
+          (reference "#PWR_AUDIO_02")
+          (unit 1)))))
+  (no_connect
+    (at 48.26 66.04)
+    (uuid "e3d5e263-8dfc-4c08-900f-2dd999879992"))
+  (wire
+    (pts
+      (xy 48.26 63.5)
+      (xy 45.72 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6c9df5cb-9140-4796-9147-bdc9613e23bf"))
+  (global_label "AMP_SD"
+    (shape bidirectional)
+    (at 45.72 63.5 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "765cab49-4b89-4df9-8ebb-1d30aa497ecd")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 45.72 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 60.96 48.26)
+      (xy 60.96 45.72))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "95f8b532-ac1d-4131-a411-76d668fb3145"))
+  (global_label "SYS_5V"
+    (shape bidirectional)
+    (at 60.96 45.72 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "1813c032-c6b4-4cb0-83c0-8e666e99252c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 60.96 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 73.66 53.34)
+      (xy 76.2 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9101f61f-e970-40c3-af46-cb563af3b7f5"))
+  (label "SPK_P"
+    (at 76.2 53.34 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "e0bf67a6-1e18-4088-9390-bdfb3c777ece"))
+  (symbol
+    (lib_id "Device:R")
+    (at 121.92 53.34 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a3cbfbee-d306-4316-ba97-c2ffb9833700")
+    (property "Reference" "R11"
+      (at 123.19 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100k"
+      (at 123.19 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 121.92 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 121.92 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "100k 1% 0603"
+      (at 121.92 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "744153de-27ed-4c51-8663-70bd16e24e3e"))
+    (pin "2"
+      (uuid "65ee315e-ea8b-4fec-ba92-c1a39999012f"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/5260f091-c027-4df6-af05-fd997a01730d"
+          (reference "R11")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 121.92 49.53)
+      (xy 121.92 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ab324f60-1880-4a21-856d-335ae06fca01"))
+  (global_label "AMP_SD"
+    (shape bidirectional)
+    (at 121.92 46.99 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "3bb8b34d-c7b8-4217-ada9-c53f30000e62")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 121.92 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 121.92 57.15)
+      (xy 121.92 59.69))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "108aa7ef-dda1-49e8-955f-16b7fd0c4c9e"))
+  (symbol
+    (lib_id "power:GND")
+    (at 121.92 59.69 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "8122254f-eeeb-4b36-bdbc-e9e273cff786")
+    (property "Reference" "#PWR_AUDIO_03"
+      (at 121.92 65.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 121.92 63.49 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 121.92 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 121.92 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "d7dfacfc-d73f-4688-b578-2ac62c8004e2"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/5260f091-c027-4df6-af05-fd997a01730d"
+          (reference "#PWR_AUDIO_03")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 167.64 53.34 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3a1666ee-dfe4-4bcb-ad11-ef3f50ca39c8")
+    (property "Reference" "C9"
+      (at 168.91 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10uF"
+      (at 168.91 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 167.64 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 167.64 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "10uF X5R/X7R 0805"
+      (at 167.64 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "91c9390b-308c-4dee-a56b-c3a5c26e3647"))
+    (pin "2"
+      (uuid "c0f147aa-b2a0-4750-979e-be54a7251d40"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/5260f091-c027-4df6-af05-fd997a01730d"
+          (reference "C9")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 167.64 49.53)
+      (xy 167.64 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8abf31fb-52d0-475e-9d46-1bcdfcf51e31"))
+  (global_label "SYS_5V"
+    (shape bidirectional)
+    (at 167.64 46.99 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "c6977a8f-6342-4427-ad91-a818049dfab1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 167.64 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 167.64 57.15)
+      (xy 167.64 59.69))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "43e20a72-d059-428f-84e7-72b013ddd726"))
+  (symbol
+    (lib_id "power:GND")
+    (at 167.64 59.69 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "661b8de7-6148-4c28-9d9c-ee72bf576630")
+    (property "Reference" "#PWR_AUDIO_04"
+      (at 167.64 65.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 167.64 63.49 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 167.64 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 167.64 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f3f06d63-144a-4a01-82ef-e6e0e4829104"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/5260f091-c027-4df6-af05-fd997a01730d"
+          (reference "#PWR_AUDIO_04")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 215.9 53.34 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "aaf6558f-3621-4382-bbe7-499fe843f043")
+    (property "Reference" "C10"
+      (at 217.17 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100nF"
+      (at 217.17 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 215.9 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 215.9 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "100nF X5R/X7R 0603"
+      (at 215.9 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "7a481f7f-ba74-4156-9ac7-247094b5b48a"))
+    (pin "2"
+      (uuid "ed89438d-422d-495d-9e10-cc0197f3c146"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/5260f091-c027-4df6-af05-fd997a01730d"
+          (reference "C10")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 215.9 49.53)
+      (xy 215.9 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a57e2b77-7b4a-43ff-a940-bf21f45a0780"))
+  (global_label "SYS_5V"
+    (shape bidirectional)
+    (at 215.9 46.99 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "91a3c73c-1bee-46df-876b-776dbf27895d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 215.9 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 215.9 57.15)
+      (xy 215.9 59.69))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e139eefe-b698-4820-9573-b8e7cc0a38cb"))
+  (symbol
+    (lib_id "power:GND")
+    (at 215.9 59.69 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "76717dac-048f-4252-9118-73f82a485d70")
+    (property "Reference" "#PWR_AUDIO_05"
+      (at 215.9 65.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 215.9 63.49 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 215.9 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 215.9 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "fb1d64ad-a490-4c41-aa57-92f38f4a9c6f"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/5260f091-c027-4df6-af05-fd997a01730d"
+          (reference "#PWR_AUDIO_05")
+          (unit 1)))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x02")
+    (at 269.24 48.26 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bd5fe39a-5298-475f-b70d-93b31bf17b44")
+    (property "Reference" "J3"
+      (at 265.43 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "SPEAKER 8ohm 1W"
+      (at 265.43 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal"
+      (at 269.24 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 269.24 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "JST S2B-PH-SM4-TB"
+      (at 269.24 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "50416ccc-3cc5-4b4a-b0f1-bad62ef2b42e"))
+    (pin "2"
+      (uuid "4e6d3cb6-78c5-4b86-9139-09ff6bb5e885"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/5260f091-c027-4df6-af05-fd997a01730d"
+          (reference "J3")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 264.16 48.26)
+      (xy 261.62 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c6dc687c-042b-46bb-a9a1-3a086c6c0120"))
+  (label "SPK_P"
+    (at 261.62 48.26 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "ddd91d6b-4abd-4f03-b931-bee5140c95f8"))
+  (wire
+    (pts
+      (xy 264.16 50.8)
+      (xy 261.62 50.8))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f3873a24-0e2c-4375-a6f8-73c20b798c0f"))
+  (label "SPK_N"
+    (at 261.62 50.8 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "eda130f0-14af-44b3-beaa-0e891db05555"))
+  (text "Audio: I2S class-D amplifier (MAX98357A)"
+    (at 25.4 25.4 0)
+    (effects
+      (font
+        (size 2.5 2.5) bold)
+      (justify left bottom))
+    (uuid "481e91fe-14da-48d4-8dd0-266812e385e9")))

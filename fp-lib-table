@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name "HandheldParts")(type "KiCad")(uri "${KIPRJMOD}/lib/HandheldParts.pretty")(options "")(descr "Footprints for P4 POCKET"))
+)

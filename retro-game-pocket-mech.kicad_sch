@@ -1,0 +1,349 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "bee3bb0e-d497-4bef-9df9-09c71114f799")
+  (paper "A3")
+  (title_block
+    (title "haruka_apps RETRO GAME POCKET - Mechanical")
+    (date "2026-12-20")
+    (rev "0.3")
+    (company "haruka_apps")
+    (comment 1 "Unofficial handheld board for Pyxel - not tested")
+    (comment 2 "License: MIT (c) 2026 haruka_apps"))
+  (lib_symbols
+    (symbol "Mechanical:MountingHole"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "H"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "MountingHole"
+        (at 0 3.175 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "mounting hole"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Mounting Hole without connection"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "MountingHole*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "MountingHole_0_1"
+        (circle
+          (center 0 0)
+          (radius 1.27)
+          (stroke
+            (width 1.27)
+            (type default))
+          (fill
+            (type none))))))
+  (symbol
+    (lib_id "Mechanical:MountingHole")
+    (at 50.8 50.8 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "aa9fbcef-c88b-4b64-ad06-dbe51258ed55")
+    (property "Reference" "H5"
+      (at 54.61 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "M3 (LCD)"
+      (at 54.61 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+      (at 50.8 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 50.8 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/dacb838d-139e-4d90-a56e-56256d5aafb8"
+          (reference "H5")
+          (unit 1)))))
+  (symbol
+    (lib_id "Mechanical:MountingHole")
+    (at 104.14 50.8 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "96f72300-ce29-473c-8222-7267f4db00a8")
+    (property "Reference" "H6"
+      (at 107.95 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "M3 (LCD)"
+      (at 107.95 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+      (at 104.14 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 104.14 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/dacb838d-139e-4d90-a56e-56256d5aafb8"
+          (reference "H6")
+          (unit 1)))))
+  (symbol
+    (lib_id "Mechanical:MountingHole")
+    (at 154.94 50.8 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "d1cacf25-d049-4778-b457-f698fe51ba37")
+    (property "Reference" "H7"
+      (at 158.75 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "M3 (LCD)"
+      (at 158.75 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+      (at 154.94 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 154.94 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/dacb838d-139e-4d90-a56e-56256d5aafb8"
+          (reference "H7")
+          (unit 1)))))
+  (symbol
+    (lib_id "Mechanical:MountingHole")
+    (at 208.28 50.8 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "e0d40478-2a30-47e5-b97e-6e89f591967e")
+    (property "Reference" "H8"
+      (at 212.09 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "M3 (LCD)"
+      (at 212.09 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+      (at 208.28 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 208.28 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/dacb838d-139e-4d90-a56e-56256d5aafb8"
+          (reference "H8")
+          (unit 1)))))
+  (symbol
+    (lib_id "Mechanical:MountingHole")
+    (at 261.62 50.8 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "78ea4945-75e6-47f2-8390-4fb478949a7b")
+    (property "Reference" "H1"
+      (at 265.43 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "M2.5"
+      (at 265.43 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+      (at 261.62 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 261.62 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/dacb838d-139e-4d90-a56e-56256d5aafb8"
+          (reference "H1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Mechanical:MountingHole")
+    (at 314.96 50.8 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "a7991e7d-3b8a-4698-8a8a-2d5d29fd5ca6")
+    (property "Reference" "H2"
+      (at 318.77 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "M2.5"
+      (at 318.77 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+      (at 314.96 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 314.96 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/dacb838d-139e-4d90-a56e-56256d5aafb8"
+          (reference "H2")
+          (unit 1)))))
+  (symbol
+    (lib_id "Mechanical:MountingHole")
+    (at 50.8 78.74 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "7ee16e27-0f63-4d13-87a4-74955ee51735")
+    (property "Reference" "H3"
+      (at 54.61 74.93 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "M2.5"
+      (at 54.61 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+      (at 50.8 78.74 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 50.8 78.74 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/dacb838d-139e-4d90-a56e-56256d5aafb8"
+          (reference "H3")
+          (unit 1)))))
+  (symbol
+    (lib_id "Mechanical:MountingHole")
+    (at 104.14 78.74 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "5992a4f9-5737-4f5f-998d-fa45193068f3")
+    (property "Reference" "H4"
+      (at 107.95 74.93 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "M2.5"
+      (at 107.95 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+      (at 104.14 78.74 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 104.14 78.74 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/dacb838d-139e-4d90-a56e-56256d5aafb8"
+          (reference "H4")
+          (unit 1)))))
+  (text "Mechanical: mounting holes (board corners) and LCD module holes (M3)"
+    (at 25.4 25.4 0)
+    (effects
+      (font
+        (size 2.5 2.5) bold)
+      (justify left bottom))
+    (uuid "0e13145d-f57c-4cc2-8f38-6ac66d250e5b")))

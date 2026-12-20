@@ -1,0 +1,1276 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "b9068822-89b2-4344-8355-bc9da3ec409d")
+  (paper "A3")
+  (title_block
+    (title "haruka_apps RETRO GAME POCKET - Buttons")
+    (date "2026-12-20")
+    (rev "0.3")
+    (company "haruka_apps")
+    (comment 1 "Unofficial handheld board for Pyxel - not tested")
+    (comment 2 "License: MIT (c) 2026 haruka_apps"))
+  (lib_symbols
+    (symbol "Switch:SW_Push"
+      (pin_numbers hide)
+      (pin_names
+        (offset 1.016) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "SW"
+        (at 1.27 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "SW_Push"
+        (at 0 -1.524 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "switch normally-open pushbutton push-button"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Push button switch, generic, two pins"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "SW_Push_0_1"
+        (circle
+          (center -2.032 0)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 1.27)
+            (xy 0 3.048))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 1.27)
+            (xy -2.54 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 2.032 0)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "power:GND"
+      (power)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "GND"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Power symbol creates a global label with name \"GND\" , ground"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 270)
+          (length 0) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))))
+  (symbol
+    (lib_id "Switch:SW_Push")
+    (at 53.34 48.26 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "34435c7d-9dec-4b73-9d25-ce1dc261652e")
+    (property "Reference" "SW10"
+      (at 59.69 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "UP"
+      (at 59.69 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
+      (at 53.34 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 53.34 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C&K PTS645SM43SMTR92 (6x6mm SMD)"
+      (at 53.34 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f88f59c7-9c57-4125-b0e0-a74992adea18"))
+    (pin "2"
+      (uuid "1416f9d0-40a6-4644-b1e5-3e1a439d076e"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "SW10")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 48.26 48.26)
+      (xy 45.72 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5f762c17-051d-4a6b-aeeb-feef793cb510"))
+  (global_label "BTN_UP"
+    (shape bidirectional)
+    (at 45.72 48.26 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "1e1037a4-aabe-4ff6-962f-a07356eca48e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 45.72 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 58.42 48.26)
+      (xy 60.96 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e286527d-3cd0-4423-bcea-00bf7d6e06e4"))
+  (symbol
+    (lib_id "power:GND")
+    (at 60.96 48.26 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "6691df76-ee9d-451c-b5ad-a767e7497c95")
+    (property "Reference" "#PWR_BUTTONS_01"
+      (at 60.96 54.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 60.96 52.06 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 60.96 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 60.96 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "2bd705f6-e260-4024-b205-185aca5dfeca"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "#PWR_BUTTONS_01")
+          (unit 1)))))
+  (symbol
+    (lib_id "Switch:SW_Push")
+    (at 111.76 48.26 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6a4090bc-dce5-445f-a610-0656376f3b92")
+    (property "Reference" "SW11"
+      (at 118.11 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "DOWN"
+      (at 118.11 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
+      (at 111.76 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 111.76 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C&K PTS645SM43SMTR92 (6x6mm SMD)"
+      (at 111.76 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "7e5e039d-943d-42c3-9565-e558dfa905a4"))
+    (pin "2"
+      (uuid "fa060027-a184-4b86-9381-b67443164641"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "SW11")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 106.68 48.26)
+      (xy 104.14 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8caca8d0-af9e-44b6-a356-cbb429e2ee19"))
+  (global_label "BTN_DOWN"
+    (shape bidirectional)
+    (at 104.14 48.26 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "be38ddb9-5943-4f86-9433-1ad54600f08e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 104.14 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 116.84 48.26)
+      (xy 119.38 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b9368dea-8886-42ed-a064-7dde5151254d"))
+  (symbol
+    (lib_id "power:GND")
+    (at 119.38 48.26 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "9b41b8e0-7abb-4fc2-8ae1-5e323ce86f1a")
+    (property "Reference" "#PWR_BUTTONS_02"
+      (at 119.38 54.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 119.38 52.06 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 119.38 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 119.38 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "1fffcb08-bd95-4b36-80fd-29ad38c6e02c"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "#PWR_BUTTONS_02")
+          (unit 1)))))
+  (symbol
+    (lib_id "Switch:SW_Push")
+    (at 167.64 48.26 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5eeea540-43cf-4a00-9f8e-237344364f89")
+    (property "Reference" "SW12"
+      (at 173.99 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "LEFT"
+      (at 173.99 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
+      (at 167.64 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 167.64 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C&K PTS645SM43SMTR92 (6x6mm SMD)"
+      (at 167.64 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "4d7d5a2a-7f75-493e-879c-42c190b9c8a3"))
+    (pin "2"
+      (uuid "14adc7f4-e4f6-446a-9358-854b2124a3f0"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "SW12")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 162.56 48.26)
+      (xy 160.02 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ecd131e6-8a56-4c18-99fc-ec5ce394999c"))
+  (global_label "BTN_LEFT"
+    (shape bidirectional)
+    (at 160.02 48.26 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "2ab447c0-b73b-4753-8b9e-2b0d38f8a646")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 172.72 48.26)
+      (xy 175.26 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "de1d2693-37f6-4730-b003-6acc0b44fa6e"))
+  (symbol
+    (lib_id "power:GND")
+    (at 175.26 48.26 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "3b085dc1-3f41-4a77-bef0-b0a26cfe9f94")
+    (property "Reference" "#PWR_BUTTONS_03"
+      (at 175.26 54.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 175.26 52.06 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 175.26 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 175.26 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "4f5fad3a-1b0e-4c07-942b-d28eb9479e69"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "#PWR_BUTTONS_03")
+          (unit 1)))))
+  (symbol
+    (lib_id "Switch:SW_Push")
+    (at 226.06 48.26 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8911739a-55ed-4663-893e-c2e7427311e3")
+    (property "Reference" "SW13"
+      (at 232.41 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "RIGHT"
+      (at 232.41 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
+      (at 226.06 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 226.06 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C&K PTS645SM43SMTR92 (6x6mm SMD)"
+      (at 226.06 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "dd020c5e-e451-48f1-9347-7d2d227f1fbc"))
+    (pin "2"
+      (uuid "0e301b36-b4a2-4659-9c00-228a1fe0a949"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "SW13")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 220.98 48.26)
+      (xy 218.44 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "36868c84-5797-4ced-b66c-29d0d18f9efb"))
+  (global_label "BTN_RIGHT"
+    (shape bidirectional)
+    (at 218.44 48.26 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "72806c56-a90c-4ebe-8b61-01f04e4d3173")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 231.14 48.26)
+      (xy 233.68 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0059fcff-6c85-4b0b-a664-0f7aa39312db"))
+  (symbol
+    (lib_id "power:GND")
+    (at 233.68 48.26 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "afa008d5-8b89-48aa-bd25-422b06380e78")
+    (property "Reference" "#PWR_BUTTONS_04"
+      (at 233.68 54.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 233.68 52.06 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 233.68 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 233.68 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a1c4bede-8d83-46b1-a74c-b8633be78fa4"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "#PWR_BUTTONS_04")
+          (unit 1)))))
+  (symbol
+    (lib_id "Switch:SW_Push")
+    (at 284.48 48.26 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6fc10025-ec39-4b97-89c8-667cdc2614cd")
+    (property "Reference" "SW14"
+      (at 290.83 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "A"
+      (at 290.83 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
+      (at 284.48 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 284.48 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C&K PTS645SM43SMTR92 (6x6mm SMD)"
+      (at 284.48 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "45e373b8-3a53-473e-a4c5-8b9485a156d4"))
+    (pin "2"
+      (uuid "ec3682a9-5916-4766-b974-b4434278036c"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "SW14")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 279.4 48.26)
+      (xy 276.86 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fc589035-4d52-4b4b-94a0-e8ad5c22cfcb"))
+  (global_label "BTN_A"
+    (shape bidirectional)
+    (at 276.86 48.26 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "28216757-695d-47c3-893c-4970f37770d6")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 276.86 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 289.56 48.26)
+      (xy 292.1 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e64a8435-6ed5-4d61-bba2-7c3ff0551344"))
+  (symbol
+    (lib_id "power:GND")
+    (at 292.1 48.26 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "18e421cb-0ea6-4de9-b2cd-6bfbbb8db7ac")
+    (property "Reference" "#PWR_BUTTONS_05"
+      (at 292.1 54.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 292.1 52.06 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 292.1 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 292.1 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "47f7490d-df7f-47be-8767-4a7d71519103"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "#PWR_BUTTONS_05")
+          (unit 1)))))
+  (symbol
+    (lib_id "Switch:SW_Push")
+    (at 342.9 48.26 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "dee7c828-35bd-49b4-8cce-0c04fad9ccdd")
+    (property "Reference" "SW15"
+      (at 349.25 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "B"
+      (at 349.25 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
+      (at 342.9 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 342.9 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C&K PTS645SM43SMTR92 (6x6mm SMD)"
+      (at 342.9 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "c905b928-4bc9-4550-a6df-1a5491d2f40d"))
+    (pin "2"
+      (uuid "0f0c4995-34bd-4824-ade0-9fd2495b5760"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "SW15")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 337.82 48.26)
+      (xy 335.28 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "969fc916-8aae-4058-9232-32020f76dfe3"))
+  (global_label "BTN_B"
+    (shape bidirectional)
+    (at 335.28 48.26 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "d95462df-56f4-4fb4-91c3-e036f7917aa7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 335.28 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 347.98 48.26)
+      (xy 350.52 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fd4cddd3-7c1a-44d2-baba-675da42bb0ba"))
+  (symbol
+    (lib_id "power:GND")
+    (at 350.52 48.26 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "9c357539-3989-4fac-9189-808f5073693a")
+    (property "Reference" "#PWR_BUTTONS_06"
+      (at 350.52 54.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 350.52 52.06 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 350.52 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 350.52 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "515fbc75-9813-4848-a66f-da167ae01e35"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "#PWR_BUTTONS_06")
+          (unit 1)))))
+  (symbol
+    (lib_id "Switch:SW_Push")
+    (at 53.34 71.12 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c7d29e17-0ac8-46d5-870b-8654c9e0333a")
+    (property "Reference" "SW16"
+      (at 59.69 69.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "X"
+      (at 59.69 73.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
+      (at 53.34 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 53.34 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C&K PTS645SM43SMTR92 (6x6mm SMD)"
+      (at 53.34 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "4a9bb6e6-9583-4c6d-a7cd-5fa4dfc35676"))
+    (pin "2"
+      (uuid "d4ec4970-6325-4a8d-926f-1930d9d1afea"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "SW16")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 48.26 71.12)
+      (xy 45.72 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e42366b6-6bac-4ade-bfe9-ed607d945f9a"))
+  (global_label "BTN_X"
+    (shape bidirectional)
+    (at 45.72 71.12 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "a9e88661-77cc-4633-a5e0-fc4a43d5a6e0")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 45.72 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 58.42 71.12)
+      (xy 60.96 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d1bd4a46-4a39-45e1-a889-4f7ae90a9950"))
+  (symbol
+    (lib_id "power:GND")
+    (at 60.96 71.12 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "8dddd732-c422-41fa-bd02-313e4d236755")
+    (property "Reference" "#PWR_BUTTONS_07"
+      (at 60.96 77.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 60.96 74.92 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 60.96 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 60.96 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "51415714-6fc4-4b28-90c1-7f97dfca157d"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "#PWR_BUTTONS_07")
+          (unit 1)))))
+  (symbol
+    (lib_id "Switch:SW_Push")
+    (at 111.76 71.12 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "586af2f4-e311-4f5f-a274-05dea3c5f59b")
+    (property "Reference" "SW17"
+      (at 118.11 69.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "Y"
+      (at 118.11 73.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
+      (at 111.76 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 111.76 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C&K PTS645SM43SMTR92 (6x6mm SMD)"
+      (at 111.76 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "2a39ea8c-4834-43cd-b3ed-26563aee0e3c"))
+    (pin "2"
+      (uuid "3084c9b5-ee73-4b35-a93d-455a55d381f0"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "SW17")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 106.68 71.12)
+      (xy 104.14 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "eeccc37a-1305-45e2-af6a-7b39c8b32df0"))
+  (global_label "BTN_Y"
+    (shape bidirectional)
+    (at 104.14 71.12 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "a15e3eb3-b303-4be4-bb0d-edff63e2d772")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 104.14 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 116.84 71.12)
+      (xy 119.38 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b967fef4-b73a-4142-97e2-919dc0e64856"))
+  (symbol
+    (lib_id "power:GND")
+    (at 119.38 71.12 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "53b56cc1-1933-4343-9163-4ee9076cca51")
+    (property "Reference" "#PWR_BUTTONS_08"
+      (at 119.38 77.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 119.38 74.92 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 119.38 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 119.38 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a454fe3c-0d70-42af-a618-6c8ee94b11c5"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "#PWR_BUTTONS_08")
+          (unit 1)))))
+  (symbol
+    (lib_id "Switch:SW_Push")
+    (at 167.64 71.12 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "93778047-2804-4560-9604-6ce73770859e")
+    (property "Reference" "SW18"
+      (at 173.99 69.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "START"
+      (at 173.99 73.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
+      (at 167.64 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 167.64 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C&K PTS645SM43SMTR92 (6x6mm SMD)"
+      (at 167.64 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "d0c187f1-d16e-4603-816e-9f64f20ac975"))
+    (pin "2"
+      (uuid "680383cf-f1c2-49c6-b0db-bc4c0a4b3f4b"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "SW18")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 162.56 71.12)
+      (xy 160.02 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "26b9edea-f83a-4300-bd86-50f1c8938494"))
+  (global_label "BTN_START"
+    (shape bidirectional)
+    (at 160.02 71.12 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "9865d29a-0d6a-4290-a872-26e9c6ef8864")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 172.72 71.12)
+      (xy 175.26 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "921410da-d84a-4f22-b919-558d037b00eb"))
+  (symbol
+    (lib_id "power:GND")
+    (at 175.26 71.12 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "9e4a5d5e-e777-4827-9886-202278e1642f")
+    (property "Reference" "#PWR_BUTTONS_09"
+      (at 175.26 77.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 175.26 74.92 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 175.26 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 175.26 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "dbba358f-ca21-43ff-830f-46fd681dde86"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "#PWR_BUTTONS_09")
+          (unit 1)))))
+  (symbol
+    (lib_id "Switch:SW_Push")
+    (at 226.06 71.12 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "4aac5643-ae69-4ded-ab6f-db3954933de4")
+    (property "Reference" "SW19"
+      (at 232.41 69.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "SELECT"
+      (at 232.41 73.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
+      (at 226.06 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 226.06 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C&K PTS645SM43SMTR92 (6x6mm SMD)"
+      (at 226.06 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f2ff507c-a9bc-4aa7-b2cc-49bcc769362d"))
+    (pin "2"
+      (uuid "4b3e53a1-296b-41d3-8a67-2798ac1caac2"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "SW19")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 220.98 71.12)
+      (xy 218.44 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "29bc0a5b-afc2-49c4-8340-8c576e4f82a1"))
+  (global_label "BTN_SELECT"
+    (shape bidirectional)
+    (at 218.44 71.12 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "2a6e6c19-ebae-4abb-9e89-09efd15b2e98")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 231.14 71.12)
+      (xy 233.68 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f0889f58-a88a-4722-935f-2872fa7a53c4"))
+  (symbol
+    (lib_id "power:GND")
+    (at 233.68 71.12 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "1c12a849-58c6-4c06-a964-187f4080fc69")
+    (property "Reference" "#PWR_BUTTONS_10"
+      (at 233.68 77.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 233.68 74.92 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 233.68 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 233.68 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f3db5f9c-084d-40ec-a8ee-9b0817c3d3a6"))
+    (instances
+      (project "retro-game-pocket"
+        (path "/0830ef5c-f767-434f-abd6-57549417f83b/6e6c0877-4b0b-4094-9672-f53d88ec7c21"
+          (reference "#PWR_BUTTONS_10")
+          (unit 1)))))
+  (text "Buttons: D-pad, A / B / X / Y, START, SELECT (to GND, internal pull-ups)"
+    (at 25.4 25.4 0)
+    (effects
+      (font
+        (size 2.5 2.5) bold)
+      (justify left bottom))
+    (uuid "b4869d29-f62c-445b-81ab-cc6eead6ced9")))

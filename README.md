@@ -1,0 +1,185 @@
+# haruka_apps RETRO GAME POCKET (rev 0.3)
+
+**An unofficial handheld game board for [Pyxel](https://github.com/kitao/pyxel), the retro game engine for Python.**
+
+![front and back](images/render_both.png)
+
+Built around the **M5Stack Stamp-P4** (ESP32-P4) module — the same chip family as the M5Stack Tab5,
+where Pyxel's Rust core already runs ([pyxel-tab5](https://github.com/harukaappscreate/pyxel-tab5)).
+Entry for **Retro Board Jam 2026** (fabPlane).
+
+> **This is an unofficial project. It is not affiliated with Pyxel, its author, M5Stack, or fabPlane.**
+> **This board has not been manufactured or tested yet.** Use at your own risk. No warranty.
+
+## Pictures
+
+| 3D (top) | 3D (bottom) |
+|---|---|
+| ![3D top](images/3d_top.png) | ![3D bottom](images/3d_bottom.png) |
+
+![3D view](images/3d_angle.png)
+
+The 3D pictures were rendered with KiCad 10 (`kicad-cli pcb render --use-board-stackup-colors`) without the LCD module.
+The microSD socket, the JST connectors, the inductor and the amplifier are shown without 3D bodies:
+their 3D models were not found in the KiCad 10 library that was used.
+
+| Board drawing (front copper) | Board drawing (back copper) |
+|---|---|
+| ![layout front](images/layout_front.png) | ![layout back](images/layout_back.png) |
+
+Schematic overview (the first page of [the schematic](retro-game-pocket-schematic.pdf)):
+
+![schematic overview](images/schematic_overview.png)
+
+## What is on the board
+
+| Part | What it does |
+|---|---|
+| M5Stack Stamp-P4 (U1) | ESP32-P4, 16 MB flash, 32 MB PSRAM. Its own USB-C is used for programming and charging |
+| 2.8" SPI LCD socket (J2) | 1x14 pin socket for the common ILI9341 240x320 module (MSP2807 size). Four M3 holes match the module, so it can sit on spacers. Q2 switches the backlight |
+| 10 buttons | D-pad, A / B / X / Y, START, SELECT (6 x 6 mm tact switches) |
+| MAX98357A (U5) | I2S class-D amplifier. An 8 Ω 1 W speaker plugs into J3 (JST-PH 2-pin) |
+| microSD (J4) | 4-bit SD bus with card detect, for games and data |
+| 1S LiPo battery (J1) | JST-PH 2-pin. Charged by MCP73831 (500 mA) from the Stamp-P4's USB-C. **Q3 protects the board if the battery connector is wired the other way** |
+| Power | POWER switch → MT3608 boost (5.1 V) → Stamp-P4 VIN. AP2112K 3.3 V for the LCD and microSD |
+| Test points (TP1–TP5) | BAT, 5V1, SYS 5V, 3V3, GND — for checking the power rails on a new board |
+| EXT (J5) | 3V3, GND, I2C (SCL/SDA), UART (TX/RX) |
+
+Board: 92 x 140 mm, 2 layers, 1.6 mm. Suggested finish: **matte black solder mask, white silkscreen, ENIG** (set in the board stackup).
+
+Silkscreen: a pixel-font title, a 16-step dither strip, and dithered pictures of haruka_apps's icon (small on the front, large on the back).
+The back also has a QR code to this repository and a marked place for the battery.
+
+### Power path
+
+- The Stamp-P4 joins **VIN** (pin 14) and its own USB 5 V with two ideal diodes (CH213K) into **SYS_5V** (pin 39).
+  This is from M5Stack's schematic of the Stamp-P4.
+- USB plugged in: 5V_USB_IN (pin 15) charges the battery. Q1 turns the boost converter off, so the board runs from USB.
+- USB unplugged, POWER on: battery → Q3 → POWER switch → MT3608 (5.1 V) → VIN.
+- When USB is plugged in, the board turns on even if the POWER switch is off.
+
+## Building it without soldering (plan)
+
+1. Order the board with assembly (PCBA). The Stamp-P4 is supplied by the customer (consigned). All other parts are in the BOM.
+2. Plug the 2.8" SPI LCD module into J2 and fix it with four M3 spacers (about 11 mm; measure your socket and module).
+3. Plug a 1S LiPo battery **with a protection circuit** into J1, and an 8 Ω 1 W speaker into J3. Stick the battery on the back.
+
+## Pin map (for firmware)
+
+| Stamp-P4 pin | Name | Net |
+|---|---|---|
+| 1 | LPG15 | LCD_BL_N |
+| 2 | LPG14 | LCD_CS |
+| 3 | LPG12 | BTN_UP |
+| 4 | LPG11 | LCD_RST |
+| 5 | LPG10 | LCD_DC |
+| 6 | LPG9 | LCD_MOSI |
+| 7 | LPG8 | LCD_SCK |
+| 8 | LPG7 | BTN_DOWN |
+| 9 | LPG1 | BTN_LEFT |
+| 10 | G50 | BAT_ADC |
+| 13 | GND | GND |
+| 14 | VIN | VBOOST |
+| 15 | 5V_USB_IN | VBUS_5V |
+| 20 | G23 | SD_D1 |
+| 21 | G22 | SD_DET |
+| 22 | G21 | BTN_X |
+| 23 | G20 | SD_CLK |
+| 24 | G19 | BTN_B |
+| 25 | G18 | BTN_A |
+| 26 | G17 | EXT_SCL |
+| 27 | G16 | EXT_SDA |
+| 29 | LPG13 | I2S_BCLK |
+| 30 | G37_U0TX | U0_TX |
+| 31 | G39 | I2S_DOUT |
+| 32 | G38_U0RX | U0_RX |
+| 34 | CHIP_EN | CHIP_EN |
+| 35 | LPG5 | AMP_SD |
+| 36 | G35_BOOT | BOOT |
+| 37 | LPG2 | I2S_LRCK |
+| 38 | GND | GND |
+| 39 | SYS_5V | SYS_5V |
+| 42 | GND | GND |
+| 46 | G32 | BTN_RIGHT |
+| 49 | G41 | BTN_START |
+| 50 | G33 | SD_CMD |
+| 51 | G31 | SD_D2 |
+| 52 | G28 | SD_D0 |
+| 53 | G30 | SD_D3 |
+| 54 | G29 | BTN_Y |
+| 55 | G52 | BTN_SELECT |
+
+The pin map was assigned by a script so that the wires are short. All GPIOs go through the ESP32-P4 GPIO matrix.
+Strapping pins G34 and G36 are not used. G35 is only used for the BOOT button.
+
+## Files
+
+| File | Contents |
+|---|---|
+| `retro-game-pocket.kicad_pro`, `*.kicad_sch`, `.kicad_pcb` | KiCad project. The schematic has 8 pages: an overview and one page per block |
+| `lib/` | Stamp-P4 symbol and footprint |
+| `retro-game-pocket-schematic.pdf` | Schematic (PDF) |
+| `fab/retro-game-pocket-gerbers.zip` | Gerber and drill files |
+| `fab/retro-game-pocket-bom.csv`, `fab/retro-game-pocket-cpl.csv` | Parts list and part positions for assembly |
+| `images/` | Pictures |
+| `checks/` | ERC and DRC reports from KiCad 10 |
+| `tools/` | The scripts that generated this design |
+
+## How AI was used
+
+haruka_apps chose the idea ("a Pyxel handheld with a battery, using the ESP32-P4 that already runs Pyxel"), the name, the look,
+the requirements and the tools, and checked the results in KiCad 10. An AI assistant (Claude) did the design work:
+
+- Read the Stamp-P4 pin map and schematic from M5Stack's documents, and the LCD module drawing, and picked the parts.
+- Wrote Python scripts that generate the schematic and the board (`tools/`).
+- Routed the board with a small A* router it wrote for this project (`tools/astar.c`, `tools/route.py`),
+  then ran KiCad's design rule check from a script.
+- Turned the icon into 1-bit dots (Floyd–Steinberg) and drew the pixel font, the dither strip and the QR code as silkscreen.
+
+What we learned:
+
+- A schematic made only from net labels is easy to generate and check, but hard to read.
+  Splitting it into one page per block, with short wires, ground symbols and an overview page, made it much easier to follow.
+- The first routing attempts failed around the 0.5 mm pitch amplifier. Two things fixed it:
+  placing the part so its pads sit on the routing grid, and routing the nets that failed first on the next try.
+- Assigning the module's pins from the part positions (instead of by hand) removed most of the wire crossings.
+- KiCad 10 renamed one footprint (`SW_SPST_PTS645` → `SW_SPST_PTS645Sx43SMTR92`) and was stricter about thermal spokes.
+  Opening the design in the newest KiCad early found both.
+- `kicad-cli pcb render` uses the colors of its preset, not the board's black solder mask,
+  unless `--use-board-stackup-colors` is given.
+
+## Checks done so far
+
+- Netlist from the schematic matches every pad on the board (271 pads).
+- KiCad 7.0.11 DRC (script): 0 clearance errors, 0 unconnected pads. Remaining warning: the POWER switch lever goes past the board edge (on purpose).
+- KiCad 10 (rev 0.3, run by haruka_apps): ERC 0 errors, DRC 0 errors and 0 unconnected pads.
+  The warnings are listed in `checks/`: symbols and footprints that differ from the KiCad 10 library copies,
+  the amplifier's center pad type, and the POWER switch lever.
+- Not done yet: a printed prototype, firmware.
+
+## Things to check before ordering
+
+- The pin order of your 2.8" LCD module (this board expects VCC, GND, CS, RESET, DC, SDI, SCK, LED, ...).
+- The card entry side of the microSD socket (Molex 104031-0811).
+- That the Stamp-P4 pads match your module (taken from M5Stack's footprint).
+
+## License
+
+MIT License, Copyright (c) 2026 haruka_apps. See `LICENSE`.
+Third-party notices are in `THIRD_PARTY_NOTICES.md`.
+
+---
+
+## 日本語
+
+**haruka_apps RETRO GAME POCKET** は、Python のレトロゲームエンジン [Pyxel](https://github.com/kitao/pyxel) 用の、**非公式**の携帯ゲーム機の基板です。
+M5Stack の **Stamp-P4**（ESP32-P4）を使います。Tab5 と同じ ESP32-P4 なので、Pyxel の Rust コアの移植（[pyxel-tab5](https://github.com/harukaappscreate/pyxel-tab5)）を土台にファームを作る予定です。
+
+> Pyxel・作者・M5Stack・fabPlane とは関係のない、非公式のものです。**まだ製造も動作確認もしていません。** 無保証です。
+
+- 液晶：2.8 インチ SPI（ILI9341、MSP2807 の大きさ）のモジュールを差して、M3 のスペーサー 4 本で固定
+- ボタン 10 個、スピーカー用アンプ、microSD、1S LiPo 電池と充電
+- 電池のコネクタが逆向きでも壊れないようにした（Q3）。電源を確かめる点（TP1〜TP5）つき
+- はんだ付けなしで組み立てられるようにした（基板屋さんの組み立てを使い、Stamp-P4 は持ち込み）
+- 見た目：マットブラックの基板に白いシルク。ドット文字のタイトル、16 段の網目、haruka_apps のアイコン、裏にこのページへの QR コード
+- 回路図と基板は AI（Claude）がスクリプトで作り、配線も自作の配線プログラムで引きました。アイデア・名前・見た目・条件は haruka_apps が決めて、KiCad 10 で確認しました

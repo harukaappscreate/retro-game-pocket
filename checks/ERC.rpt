@@ -1,0 +1,42 @@
+ERC report (2026-12-20T12:24:41, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[lib_symbol_mismatch]: シンボル 'LED' が、ライブラリ 'Device' のコピーと一致しません
+    ; warning
+    @(99.06 mm, 86.36 mm): シンボル D1 [LED]
+[lib_symbol_mismatch]: シンボル 'LED' が、ライブラリ 'Device' のコピーと一致しません
+    ; warning
+    @(99.06 mm, 182.88 mm): シンボル D3 [LED]
+[lib_symbol_mismatch]: シンボル '2N7002' が、ライブラリ 'Transistor_FET' のコピーと一致しません
+    ; warning
+    @(340.36 mm, 121.92 mm): シンボル Q1 [2N7002]
+[lib_symbol_mismatch]: シンボル 'Micro_SD_Card_Det2' が、ライブラリ 'Connector' のコピーと一致しません
+    ; warning
+    @(71.12 mm, 58.42 mm): シンボル J4 [Micro_SD_Card_Det2]
+
+***** Sheet /Power/
+
+***** Sheet /MCU/
+
+***** Sheet /LCD/
+
+***** Sheet /Audio/
+[pin_to_pin]: ピンのタイプ 未指定 と 電源入力 が接続されています
+    ; warning
+    @(63.50 mm, 73.66 mm): Symbol U5 ピン 17 [PAD, 未指定, ライン]
+    @(63.50 mm, 76.20 mm): Symbol #PWR_AUDIO_02 非表示ピン 1 [GND, 電源入力, ライン]
+
+***** Sheet /microSD/
+
+***** Sheet /Buttons/
+
+***** Sheet /Mechanical/
+
+ ** ERC messages: 5  Errors 0  Warnings 5
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
