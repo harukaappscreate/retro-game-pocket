@@ -58,11 +58,31 @@ The back also has a QR code to this repository and a marked place for the batter
 - USB unplugged, POWER on: battery → Q3 → POWER switch → MT3608 (5.1 V) → VIN.
 - When USB is plugged in, the board turns on even if the POWER switch is off.
 
-## Building it without soldering (plan)
+## Building one
 
-1. Order the board with assembly (PCBA). The Stamp-P4 is supplied by the customer (consigned). All other parts are in the BOM.
-2. Plug the 2.8" SPI LCD module into J2 and fix it with four M3 spacers (about 11 mm; measure your socket and module).
-3. Plug a 1S LiPo battery **with a protection circuit** into J1, and an 8 Ω 1 W speaker into J3. Stick the battery on the back.
+Nobody has built it yet, so take this as the plan. No soldering by hand is planned: the factory places the parts, and the rest is
+plugged in. All parts are on the front.
+
+1. **Order the board with assembly.** Upload `fab/retro-game-pocket-gerbers.zip`: 2 layers, 92 x 140 mm, 1.6 mm, matte black
+   solder mask, white silkscreen, ENIG. The parts list is `fab/retro-game-pocket-bom.csv`, the places are in
+   `fab/retro-game-pocket-cpl.csv`. Check in the preview that the polarized parts are turned the right way: D1 to D3 and the chips.
+2. **The Stamp-P4 (U1)** is M5Stack's S013. Ask the factory to buy it, or send them one. The parts list calls it "consigned".
+3. **Buy what the factory does not place:** a 2.8" SPI LCD module (ILI9341, MSP2807 size, with its pins already soldered),
+   4 M3 spacers of about 11 mm with screws, a 1S LiPo battery **with a protection circuit** and a 2-pin JST-PH plug, an 8 Ω 1 W
+   speaker with the same plug, a microSD card.
+4. **Check the power first**, without display and battery: plug USB-C into the Stamp-P4. The green PWR light goes on. Measure at the
+   test points against GND: SYS is about 5 V, 3V3 is 3.3 V.
+5. **Display:** unplug USB. Compare the names of the module's pins with the list below, push it into J2 with pin 1 at the mark
+   "PIN 1", and fix it with the spacers. Measure your module before you buy them.
+6. **Speaker:** plug it into J3 (SPK).
+7. **Battery:** set POWER to off. The plug must have + at pin 1 of J1; not all batteries on sale do. If it is the other way round, Q3
+   keeps the current away from the board, and nothing happens. Stick the battery on the marked place on the back. Set POWER to
+   ON: BAT is 3 to 4.2 V, 5V1 about 5.1 V. With USB plugged in, the battery is charged and the red CHG light is on.
+8. **Firmware:** there is none yet. The board's pins are in the next chapter, and its base will be
+   [pyxel-tab5](https://github.com/harukaappscreate/pyxel-tab5). For programming, use the USB-C of the Stamp-P4: hold BOOT, press
+   RESET, let go of BOOT.
+
+J2 expects, from pin 1: VCC, GND, CS, RESET, DC, SDI (MOSI), SCK, LED. The other pins of the module are not needed.
 
 ## Pin map (for firmware)
 
@@ -180,6 +200,6 @@ M5Stack の **Stamp-P4**（ESP32-P4）を使います。Tab5 と同じ ESP32-P4 
 - 液晶：2.8 インチ SPI（ILI9341、MSP2807 の大きさ）のモジュールを差して、M3 のスペーサー 4 本で固定
 - ボタン 10 個、スピーカー用アンプ、microSD、1S LiPo 電池と充電
 - 電池のコネクタが逆向きでも壊れないようにした（Q3）。電源を確かめる点（TP1〜TP5）つき
-- はんだ付けなしで組み立てられるようにした（基板屋さんの組み立てを使い、Stamp-P4 は持ち込み）
+- はんだ付けなしで組み立てられるようにした（基板屋さんの組み立てを使う）。手順は上の英語の「Building one」にある。ファームウェアはまだ無い
 - 見た目：マットブラックの基板に白いシルク。ドット文字のタイトル、16 段の網目、haruka_apps のアイコン、裏にこのページへの QR コード
 - 回路図と基板は AI（Claude）がスクリプトで作り、配線も自作の配線プログラムで引きました。アイデア・名前・見た目・条件は haruka_apps が決めて、KiCad 10 で確認しました
