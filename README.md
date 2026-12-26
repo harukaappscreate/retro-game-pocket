@@ -40,7 +40,7 @@ Schematic overview (the first page of [the schematic](retro-game-pocket-schemati
 | 10 buttons | D-pad, A / B / X / Y, START, SELECT (6 x 6 mm tact switches) |
 | MAX98357A (U5) | I2S class-D amplifier. An 8 Ω 1 W speaker plugs into J3 (JST-PH 2-pin) |
 | microSD (J4) | 4-bit SD bus with card detect, for games and data |
-| 1S LiPo battery (J1) | JST-PH 2-pin. Charged by MCP73831 (500 mA) from the Stamp-P4's USB-C. **Q3 protects the board if the battery connector is wired the other way** |
+| 1S LiPo battery (J1) | JST-PH 2-pin. Charged by MCP73831 (500 mA) from the Stamp-P4's USB-C. **Without USB, Q3 protects the board if the battery connector is wired the other way. With USB plugged in, it does not** (see [Building one](#building-one), step 7) |
 | Power | POWER switch → MT3608 boost (5.1 V) → Stamp-P4 VIN. AP2112K 3.3 V for the LCD and microSD |
 | Test points (TP1–TP5) | BAT, 5V1, SYS 5V, 3V3, GND — for checking the power rails on a new board |
 | EXT (J5) | 3V3, GND, I2C (SCL/SDA), UART (TX/RX) |
@@ -75,9 +75,14 @@ plugged in. All parts are on the front.
 5. **Display:** unplug USB. Compare the names of the module's pins with the list below, push it into J2 with pin 1 at the mark
    "PIN 1", and fix it with the spacers. Measure your module before you buy them.
 6. **Speaker:** plug it into J3 (SPK).
-7. **Battery:** set POWER to off. The plug must have + at pin 1 of J1; not all batteries on sale do. If it is the other way round, Q3
-   keeps the current away from the board, and nothing happens. Stick the battery on the marked place on the back. Set POWER to
-   ON: BAT is 3 to 4.2 V, 5V1 about 5.1 V. With USB plugged in, the battery is charged and the red CHG light is on.
+7. **Battery:** unplug USB and set POWER to off. The plug must have + at pin 1 of J1; not all batteries on sale do. Check it with a
+   meter before you plug it in.
+   - Then measure BAT against GND, still without USB: 3 to 4.2 V is right. If there is nothing, the battery is empty or the
+     wrong way round: take it out.
+   - **Do not plug in USB before BAT is right.** Without USB, Q3 keeps a battery that is the wrong way round away from the board. With
+     USB, the voltage of the charger opens Q3, and the battery is connected the wrong way round.
+   - Stick the battery on the marked place on the back. Set POWER to ON: 5V1 is about 5.1 V. With USB plugged in, the battery is
+     charged and the red CHG light is on.
 8. **Firmware:** there is none yet. The board's pins are in the next chapter, and its base will be
    [pyxel-tab5](https://github.com/harukaappscreate/pyxel-tab5). For programming, use the USB-C of the Stamp-P4: hold BOOT, press
    RESET, let go of BOOT.
@@ -199,7 +204,7 @@ M5Stack の **Stamp-P4**（ESP32-P4）を使います。Tab5 と同じ ESP32-P4 
 
 - 液晶：2.8 インチ SPI（ILI9341、MSP2807 の大きさ）のモジュールを差して、M3 のスペーサー 4 本で固定
 - ボタン 10 個、スピーカー用アンプ、microSD、1S LiPo 電池と充電
-- 電池のコネクタが逆向きでも壊れないようにした（Q3）。電源を確かめる点（TP1〜TP5）つき
+- 電池のコネクタが逆向きのときの保護つき（Q3）。**ただし、USB をつないでいるときは守れない**ので、電池の向きを確かめるまで USB をつながない（上の「Building one」の 7）。電源を確かめる点（TP1〜TP5）つき
 - はんだ付けなしで組み立てられるようにした（基板屋さんの組み立てを使う）。手順は上の英語の「Building one」にある。ファームウェアはまだ無い
 - 見た目：マットブラックの基板に白いシルク。ドット文字のタイトル、16 段の網目、haruka_apps のアイコン、裏にこのページへの QR コード
 - 回路図と基板は AI（Claude）がスクリプトで作り、配線も自作の配線プログラムで引きました。アイデア・名前・見た目・条件は haruka_apps が決めて、KiCad 10 で確認しました
