@@ -2,6 +2,14 @@
 
 **An unofficial handheld game board for [Pyxel](https://github.com/kitao/pyxel), the retro game engine for Python.**
 
+**[Try it in the browser](https://harukaappscreate.github.io/retro-game-pocket/)** (English / 日本語): press the buttons of the board with your fingers or the keyboard.
+
+![Drawing a hero, making a tune, playing it, turning the board over, taking it apart](images/play.gif)
+
+The page is a picture of what the board is for. Draw a hero of 16 x 16 dots, make a tune of 16 notes, and the tune becomes the path you
+run on: high notes are high blocks, rests are gaps. **These three programs exist only in the page.** They are written in JavaScript, they do
+not use Pyxel, and they are not firmware for the board.
+
 ![front and back](images/render_both.png)
 
 Built around the **M5Stack Stamp-P4** (ESP32-P4) module — the same chip family as the M5Stack Tab5,
@@ -146,6 +154,7 @@ Strapping pins G34 and G36 are not used. G35 is only used for the BOOT button.
 | `retro-game-pocket-schematic.pdf` | Schematic (PDF) |
 | `fab/retro-game-pocket-gerbers.zip` | Gerber and drill files |
 | `fab/retro-game-pocket-bom.csv`, `fab/retro-game-pocket-cpl.csv` | Parts list and part positions for assembly |
+| `docs/`, `web/` | The page to try in the browser, and what it is made from ([web/README.md](web/README.md)) |
 | `images/` | Pictures |
 | `checks/` | ERC and DRC reports from KiCad 10 |
 | `tools/` | The scripts that generated this design |
@@ -159,6 +168,7 @@ the requirements and the tools, and checked the results in KiCad 10. An AI assis
 - Wrote Python scripts that generate the schematic and the board (`tools/`).
 - Routed the board with a small A* router it wrote for this project (`tools/astar.c`, `tools/route.py`),
   then ran KiCad's design rule check from a script.
+- Wrote the page in `web/`, and tested it with a browser run by a script.
 - Turned the icon into 1-bit dots (Floyd–Steinberg) and drew the pixel font, the dither strip and the QR code as silkscreen.
 
 What we learned:
@@ -199,6 +209,9 @@ Third-party notices are in `THIRD_PARTY_NOTICES.md`.
 
 **haruka_apps RETRO GAME POCKET** は、Python のレトロゲームエンジン [Pyxel](https://github.com/kitao/pyxel) 用の、**非公式**の携帯ゲーム機の基板です。
 M5Stack の **Stamp-P4**（ESP32-P4）を使います。Tab5 と同じ ESP32-P4 なので、Pyxel の Rust コアの移植（[pyxel-tab5](https://github.com/harukaappscreate/pyxel-tab5)）を土台にファームを作る予定です。
+
+**[ブラウザで触れるページ](https://harukaappscreate.github.io/retro-game-pocket/)**（日本語ボタンつき）：主人公を描いて、16 音の曲を作ると、その曲がそのまま走る道になります。
+この 3 つの遊びはページの中だけのもので（JavaScript、Pyxel は使っていません）、基板のファームウェアではありません。
 
 > Pyxel・作者・M5Stack・fabPlane とは関係のない、非公式のものです。**まだ製造も動作確認もしていません。** 無保証です。
 
